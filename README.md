@@ -1,2 +1,5 @@
 # trimmy
-The space that create your hairstyle and it your entire personality 
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
